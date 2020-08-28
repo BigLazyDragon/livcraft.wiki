@@ -2,8 +2,7 @@ Links to documentation for plugins, some original notes on things that aren't no
 
 **Wikis**
 ===
-> 📔*CoreProtect*
-> https://www.spigotmc.org/resources/coreprotect.8631/
+> 📔[*CoreProtect*](https://www.spigotmc.org/resources/coreprotect.8631/)
 > 
 > 📔*Luckperms (1)* https://github.com/lucko/LuckPerms/wiki
 > 
