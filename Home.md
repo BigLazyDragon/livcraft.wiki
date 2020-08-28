@@ -1,43 +1,44 @@
 Links to documentation for plugins, some original notes on things that aren't noted in proprietary documentation.
 
-**Wikis**
+# Wikis
 ===
 > 📔[*CoreProtect*](https://www.spigotmc.org/resources/coreprotect.8631/)
 > 
-> 📔*Luckperms (1)* https://github.com/lucko/LuckPerms/wiki
+> 📔[*DiscordSRV*](https://github.com/DiscordSRV/DiscordSRV/wiki)
 > 
-> 📔*Luckperms (2)* https://luckperms.net/wiki/Home
+> 📔[*EssentialsX*](https://essinfo.xeya.me/)
 > 
-> 📔*PlotSquared* https://wiki.intellectualsites.com/plotsquared/home
+> 📔[*FAWE*](https://wiki.intellectualsites.com/FastAsyncWorldEdit/index)
 > 
-> 📔 *FAWE* https://wiki.intellectualsites.com/FastAsyncWorldEdit/index
+> 📔*Luckperms* [(1)](https://github.com/lucko/LuckPerms/wiki), [(2)](https://luckperms.net/wiki/Home)
 > 
-> 📔 *PlaceholderAPI*
-> https://github.com/PlaceholderAPI/PlaceholderAPI/wiki
+> 📔[*LWCX*](https://github.com/pop4959/LWCX/wiki)
 > 
-> 📔 *DiscordSRV* https://github.com/DiscordSRV/DiscordSRV/wiki
+> 📔[*Multiverse*](https://github.com/Multiverse/Multiverse-Core/wiki)
+>
+> 📔[*PlaceholderAPI*](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki)
 > 
-> 📔 *Timings* https://www.spigotmc.org/wiki/timings/
+> 📔[*PlotSquared*](https://wiki.intellectualsites.com/plotsquared/home)
 > 
-> 📔 *Multiverse-Core* https://github.com/Multiverse/Multiverse-Core/wiki
+> 📔[*Timings*](https://www.spigotmc.org/wiki/timings/)
 > 
-> 📔 *EssentialsX* https://essinfo.xeya.me/
+> 📔[*WorldGuard*](https://worldguard.enginehub.org/en/latest/)
 > 
-> 📔 *LWCX* https://github.com/pop4959/LWCX/wiki
-> 
-> 📔 *WorldGuard*
-> https://worldguard.enginehub.org/en/latest/
-> 
-> 📔 *HelpChat Plugins (DeluxeCommands, DeluxeChat, MessageAnnouncer)*
-> https://wiki.helpch.at/
+> ## HelpChat Plugins
+>
+> 📔[*DeluxeCommands*](https://wiki.helpch.at/clips-plugins/deluxecommands)
+>
+> 📔[*DeluxeChat*](https://wiki.helpch.at/clips-plugins/deluxechat)
+>
+> 📔[*MessageAnnouncer*](https://wiki.helpch.at/clips-plugins/messageannouncer)
 
-**Guides**
+# Guides
 ===
-Basic server optimization https://www.spigotmc.org/threads/guide-server-optimization%E2%9A%A1.283181/
+[Basic server optimization](https://www.spigotmc.org/threads/guide-server-optimization%E2%9A%A1.283181/)
 
-**Communities**
+# Communities
 ===
-> *R/Admincraft (+ Discord)* https://www.reddit.com/r/admincraft/
+>[*R/Admincraft(+ Discord)*](https://www.reddit.com/r/admincraft/)
 
 **Downloads**
 ===
