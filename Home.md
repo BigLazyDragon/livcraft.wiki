@@ -6,7 +6,7 @@ Links to documentation for plugins, some original notes on things that aren't no
 > 
 > 📔[*DiscordSRV*](https://github.com/DiscordSRV/DiscordSRV/wiki)
 > 
-> 📔[*EssentialsX*](https://essinfo.xeya.me/)
+> 📔*EssentialsX* [1](https://essentialsx.net/wiki/Home.html) (better), [2](https://essinfo.xeya.me/)
 > 
 > 📔[*FAWE*](https://wiki.intellectualsites.com/FastAsyncWorldEdit/index)
 > 
