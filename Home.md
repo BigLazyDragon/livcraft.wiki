@@ -1,5 +1,6 @@
 Links to documentation for plugins, some original notes on things that aren't noted in proprietary documentation.
-
+# Procedures
+to keep the server from restarting while performing extended maintenance, make sure to disable scheduled tasks "automatic reboot" and "6 hour restart if empty"
 # Wikis
 ===
 > 📔[*CoreProtect*](https://www.spigotmc.org/resources/coreprotect.8631/)
