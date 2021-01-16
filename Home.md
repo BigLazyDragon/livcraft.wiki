@@ -2,7 +2,7 @@ Links to documentation for plugins, some original notes on things that aren't no
 # Procedures
 ## Updating Plugins:
 - Download *all* the new plugin jars you need (I save them all to a folder on my computer dedicated to Livcraft files)
-- **Make sure** to check release notes on new versions for any special installation steps
+- **Make sure to check release notes** on new versions for any special installation steps
 - Stop the minecraft server (to keep the server from restarting while performing extended maintenance, make sure to disable scheduled tasks "automatic reboot" and "6 hour restart if empty")
 - Login to the FTP server using the client of your choice (recommend [WinSCP](https://winscp.net/eng/download.php))
 - Navigate to the server's plugins folder and delete the old plugin jar on the server side
