@@ -1,6 +1,7 @@
 Links to documentation for plugins, some original notes on things that aren't noted in proprietary documentation.
 # Procedures
 ## Updating Plugins:
+- If updating DiscordSRV, back up the linked accounts json file and config files
 - Download *all* the new plugin jars you need (I save them all to a folder on my computer dedicated to Livcraft files)
 - **Make sure to check release notes** on new versions for any special installation steps
 - Stop the minecraft server (to keep the server from restarting while performing extended maintenance, make sure to disable scheduled tasks "automatic reboot" and "6 hour restart if empty")
@@ -8,6 +9,7 @@ Links to documentation for plugins, some original notes on things that aren't no
 - Navigate to the server's plugins folder and delete the old plugin jar on the server side
 - If you have the split screen view in WinSCP, you should be able to simply drag and drop the new jar from your computer's folder into the server plugins folder
 - Start the server again
+- If updating DiscordSRV, double-check the linked account json file and config files
 
 # Wikis
 ===
